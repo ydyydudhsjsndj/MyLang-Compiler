@@ -1,0 +1,15 @@
+
+n is 5
+total is 0
+i is 1
+
+loop i <= n:
+    total = total + i
+    i = i + 1
+
+say total
+
+when total > 10:
+    say 1
+otherwise:
+    say 0
